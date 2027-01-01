@@ -39,6 +39,7 @@ The table below is **generated from `data/providers.json`** — edit that file a
 | [Glhf.chat](https://glhf.chat) | api | Free OpenAI-compatible API for many open models. No card. | `—` | — | ❌ no | 2026-07-08 |
 | [AI21 Labs](https://docs.ai21.com) | api | Free tier with monthly usage (Jamba, Maestro). No card. | `—` | — | ❌ no | 2026-07-08 |
 | [Exa (web search API)](https://exa.ai) | api | Free tier for AI web search / retrieval API. No card. | `—` | — | ❌ no | 2026-07-08 |
+| [BuildItOmi (Arka API)](https://arka.builditomi.com/limits) | api | 10M tokens (input + output) once per account, no expiry. OpenAI-compatible, Arka 1.3 Max, 262K context. No card. | `arka-1.3-max` | One-time 10M tokens for new accounts. | ❌ no | 2027-01-01 |
 <!-- TABLE_END -->
 
 ## How to use
