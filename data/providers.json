@@ -325,6 +325,18 @@
       "credit_card": false,
       "last_verified": "2026-07-08",
       "last_checked": "2026-12-28"
+    },
+    {
+      "name": "BuildItOmi (Arka API)",
+      "url": "https://arka.builditomi.com/limits",
+      "category": "api",
+      "free_tier": "10M tokens (input + output) once per account, no expiry. OpenAI-compatible, Arka 1.3 Max, 262K context. No card.",
+      "promo": "One-time 10M tokens for new accounts.",
+      "credit_card": false,
+      "free_models": [
+        "arka-1.3-max"
+      ],
+      "last_verified": "2027-01-01"
     }
   ]
 }
